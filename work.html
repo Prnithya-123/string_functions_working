@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>String Functions</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+        }
+        body{
+            margin:40px;
+        }
+        input,button{
+            font-size: 15px;
+            padding:8px;
+        }
+        .result {
+            margin-top: 20px;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+            max-width: 600px;
+            background:linear-gradient(75deg,pink,violet);
+        }
+        .result div{
+            border:1px solid black;
+            padding:10px;
+            border-radius:10px;
+            
+        }
+    </style>
+</head>
+
+<body>
+
+    <input type="text" id="string" placeholder="Enter a string" />
+    <button onclick="stringFunctionsWorking()">Do</button>
+
+    <div class="result">
+        <div>Length: <span id="length"></span></div>
+        <div>Upper Case: <span id="upperCase"></span></div>
+        <div>Lower Case: <span id="lowerCase"></span></div>
+        <div> Middle Character:<span id="middleCharacter"></span></div>
+        <div> Total Words:<span id="totalWords"></span></div>
+        <div> Vowels Count:<span id="vowelsCount"></span></div>
+        <div>Consonant:<span id="Consonant"></span></div>
+        <div> Camel Case:<span id="camelCase"></span></div>
+    </div>
+
+
+    <script src="work.js"></script>
+</body>
+
+</html>
